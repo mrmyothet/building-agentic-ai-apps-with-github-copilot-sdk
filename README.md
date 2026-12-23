@@ -1,2 +1,1 @@
-# building-agentic-ai-apps-with-github-copilot-sdk
-Building Agentic AI Apps
+# Building Agentic AI Apps with GitHub Copilot SDK
